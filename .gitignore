@@ -1,0 +1,30 @@
+# IDE and editor metadata
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime and build output
+bin/
+dist/
+*.exe
+*.test
+*.out
+*.log
+
+# Local caches and temporary files
+.cache/
+.tmp/
+tmp/
+coverage/
+coverage.*
